@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zema Screen Reader</string>
+    <string name="service_description">Zema Screen Reader reads aloud what is on your screen and lets you move through items by swiping. To do this it needs to see screen content and handle touch.</string>
+    <string name="status_on">Zema is turned on.</string>
+    <string name="status_off">Zema is turned off.</string>
+    <string name="how_to_title">How to turn it on</string>
+    <string name="how_to_body">Tap the button below. In Accessibility settings, find Zema Screen Reader, turn it on, and confirm. Keep TalkBack installed as a backup. To stop Zema at any time, swipe down then left, or turn it off in Accessibility settings.</string>
+    <string name="open_settings">Open accessibility settings</string>
+    <string name="spoken_on">Zema Screen Reader on</string>
+    <string name="spoken_off">Zema stopped</string>
+</resources>
