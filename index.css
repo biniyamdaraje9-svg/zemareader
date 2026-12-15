@@ -1,0 +1,102 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: "Plus Jakarta Sans", "Noto Sans Ethiopic", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    --app-bg: #f8fafc;
+    --app-surface: #ffffff;
+    --app-surface-alt: #f1f5f9;
+    --app-text: #0f172a;
+    --app-text-muted: #475569;
+    --app-border: #cbd5e1;
+    --app-accent: #0f4c81;
+    --app-accent-hover: #0a365c;
+    --app-accent-text: #ffffff;
+    --app-focus: #1d4ed8;
+  }
+
+  html.dark {
+    --app-bg: #0b1120;
+    --app-surface: #111827;
+    --app-surface-alt: #1e293b;
+    --app-text: #f8fafc;
+    --app-text-muted: #cbd5e1;
+    --app-border: #334155;
+    --app-accent: #38bdf8;
+    --app-accent-hover: #7dd3fc;
+    --app-accent-text: #0f172a;
+    --app-focus: #fbbf24;
+  }
+
+  html.high-contrast {
+    --app-bg: #000000;
+    --app-surface: #000000;
+    --app-surface-alt: #121212;
+    --app-text: #ffffff;
+    --app-text-muted: #facc15;
+    --app-border: #ffffff;
+    --app-accent: #facc15;
+    --app-accent-hover: #fde047;
+    --app-accent-text: #000000;
+    --app-focus: #facc15;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--app-bg);
+    color: var(--app-text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html.text-scale-standard {
+    font-size: 16px;
+  }
+
+  html.text-scale-large {
+    font-size: 18px;
+  }
+
+  html.text-scale-xlarge {
+    font-size: 21px;
+  }
+
+  *:focus-visible {
+    outline: 3px solid var(--app-focus);
+    outline-offset: 2px;
+  }
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  padding: 0.75rem 1.25rem;
+  font-weight: 700;
+  background-color: var(--app-accent);
+  color: var(--app-accent-text);
+  border-radius: 0.5rem;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,7 +1,20 @@
-# Zema Screen Reader (Phase 1)
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-Native Android screen reader in Kotlin. Phase 1 = speak focused item, swipe next/previous, double tap activate, stop gesture.
+# Run and deploy your AI Studio app
 
-Build: push to GitHub, open Actions, download the zema-debug-apk artifact.
+This contains everything you need to run your app locally.
 
-Status: UNTESTED on a real device. Not a finished screen reader.
+View your app in AI Studio: https://ai.studio/apps/a1aa8125-58e3-4b8e-b1de-381704e3f11f
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
